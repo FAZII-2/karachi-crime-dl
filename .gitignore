@@ -1,0 +1,22 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw data (not committed; README links to Kaggle)
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed data and heavy outputs
+data/processed/*
+!data/processed/.gitkeep
+
+# Secrets
+kaggle.json
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

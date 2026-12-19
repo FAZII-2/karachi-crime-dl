@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+plotly
+statsmodels
+pyarrow
+joblib
+pyyaml
+tqdm
+ipykernel
+nbformat
+kaggle

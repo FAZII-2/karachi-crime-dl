@@ -1,0 +1,18 @@
+project:
+  name: karachi-crime-dl
+  seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  models: models/saved
+  figures: reports/figures
+
+data:
+  date_col: DATE
+  town_col: TOWN
+  target_clf: CRIME_TYPE
+
+split:
+  train_end: "2023-12-31"
+  val_end: "2024-12-31"
