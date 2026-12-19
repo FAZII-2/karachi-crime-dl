@@ -1,0 +1,13 @@
+model,split,accuracy,macro_F1
+logistic reg (location+time),test,0.1815,0.349
+random forest (location+time),test,0.1683,0.3415
+logistic reg (location),test,0.1809,0.3363
+random forest (location),test,0.1816,0.3363
+subdivision lookup (top crime),test,0.1955,0.2498
+majority class,test,0.106,0.0071
+logistic reg (location+time),val,0.1822,0.3525
+random forest (location+time),val,0.1702,0.3467
+logistic reg (location),val,0.1847,0.3423
+random forest (location),val,0.1838,0.3414
+subdivision lookup (top crime),val,0.1958,0.2552
+majority class,val,0.0996,0.0067

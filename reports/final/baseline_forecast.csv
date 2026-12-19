@@ -1,0 +1,9 @@
+split,model,MAE,RMSE,MAPE %
+val,naive (last week),5.017,6.613,30.874
+val,seasonal naive (52w),4.85,6.426,29.151
+val,rolling mean (8w),3.757,4.873,23.824
+val,town mean (train),3.521,4.618,22.591
+test,naive (last week),5.298,6.927,32.288
+test,seasonal naive (52w),5.162,6.573,30.205
+test,rolling mean (8w),3.943,5.05,24.559
+test,town mean (train),3.768,4.781,22.989
