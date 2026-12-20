@@ -1,0 +1,9 @@
+model,split,accuracy,macro_F1
+LR town+subdivision,test,0.2169,0.231
+LR town,test,0.1849,0.1609
+CONTROL shuffled labels,test,0.065,0.0661
+majority family,test,0.1987,0.0332
+LR town+subdivision,val,0.2197,0.2365
+LR town,val,0.1906,0.1653
+CONTROL shuffled labels,val,0.0629,0.0632
+majority family,val,0.1921,0.0322

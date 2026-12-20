@@ -12,4 +12,5 @@ pyyaml
 tqdm
 ipykernel
 nbformat
-kaggle
+kaggletensorflow
+streamlit
