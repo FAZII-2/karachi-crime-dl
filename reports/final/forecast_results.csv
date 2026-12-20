@@ -1,0 +1,9 @@
+model,split,MAE,RMSE,MAPE %
+GRU,test,3.765,4.793,22.772
+town mean (train),test,3.768,4.781,22.989
+LSTM,test,3.773,4.793,22.762
+CNN1D,test,3.781,4.803,22.838
+GRU,val,3.517,4.611,22.394
+town mean (train),val,3.521,4.618,22.591
+CNN1D,val,3.527,4.624,22.435
+LSTM,val,3.528,4.617,22.417

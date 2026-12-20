@@ -1,0 +1,31 @@
+,precision,recall,f1-score,support
+Assault,0.109,0.215,0.145,1198.0
+Cellphone Snatching,0.686,1.0,0.814,155.0
+Drug Mafia Activity,0.699,1.0,0.823,130.0
+Drug Possession,0.108,0.073,0.087,1145.0
+Ethnic Conflict,0.348,1.0,0.516,79.0
+Extortion,0.093,0.183,0.123,1070.0
+Gang Activity,0.164,0.113,0.134,1108.0
+Gang Violence,0.581,0.041,0.076,1496.0
+Gun Violence,0.452,1.0,0.623,152.0
+Homicide,0.158,0.193,0.174,1081.0
+Industrial Hazards,0.083,0.152,0.107,1023.0
+Industrial Theft,0.699,1.0,0.823,109.0
+Kidnapping,0.082,0.04,0.054,1022.0
+Land Grabbing,0.087,0.121,0.101,1075.0
+Mobile Snatching,0.393,1.0,0.564,33.0
+Mugging,0.392,1.0,0.563,141.0
+Murder,0.203,0.104,0.137,1684.0
+Phone Theft,0.406,0.976,0.573,84.0
+Political Violence,0.223,0.224,0.223,1192.0
+Robbery,0.163,0.022,0.039,2134.0
+Shootings,0.214,1.0,0.352,191.0
+Snatching,0.209,0.026,0.046,1962.0
+Street Crimes,0.695,1.0,0.82,130.0
+Street Snatching,0.286,0.029,0.053,69.0
+Targeted Killing,0.347,1.0,0.515,128.0
+Theft,0.195,0.368,0.255,1487.0
+Violence,0.306,1.0,0.469,57.0
+accuracy,0.186,0.186,0.186,0.186
+macro avg,0.31,0.514,0.341,20135.0
+weighted avg,0.207,0.186,0.152,20135.0
